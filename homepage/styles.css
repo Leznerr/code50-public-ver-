@@ -1,0 +1,262 @@
+/* General Styles */
+body {
+    font-family: 'Fredoka One', cursive; /* Fun and unique font */
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #ff7e5f, #feb47b); /* Gradient background */
+    background-attachment: fixed;
+    background-size: cover;
+    color: #fff; /* White text color */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Full viewport height */
+}
+
+/* Header Styles */
+header {
+    padding: 0;
+    text-align: center;
+    color: #fff; /* White text color */
+}
+
+/* Footer Styles */
+footer {
+    background: purple; /* Purple background */
+    padding: 0.5em 1em;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    color: purple; /* Purple text color */
+}
+
+/* Navigation Styles */
+nav {
+    margin-bottom: 1em;
+}
+
+/* Container Styles */
+.container {
+    margin-top: 1em;
+    flex: 1; /* Flex to fill available space */
+}
+
+/* Section Styles */
+section {
+    margin-bottom: 2em;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
+    padding: 1em;
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Image Styles */
+img {
+    border: 2px solid #ddd; /* Light gray border */
+    border-radius: 5px; /* Rounded corners */
+}
+
+/* Button Styles */
+.btn-primary {
+    background-color: #007bff; /* Primary blue color */
+    border-color: #007bff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar-collapse {
+        text-align: center;
+    }
+
+    .navbar-nav {
+        flex-direction: column; /* Stack nav items vertically */
+    }
+
+    .navbar-nav .nav-item {
+        margin-bottom: 0.5em;
+    }
+}
+
+/* Welcome Section Styles */
+#welcome {
+    color: white;
+    background-color: hsl(300, 100%, 25%); /* Dark purple background */
+    font-family: 'Bangers', cursive; /* Fun and unique font */
+    text-align: center;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 8px; /* Rounded corners */
+    width: 80%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+    border: none;
+    font-size: 37px;
+    font-weight: 700; /* Bold text */
+}
+
+/* Custom Navbar Styles */
+.navbar-custom {
+    background-color: rgba(128, 0, 128, 0.9); /* Dark purple background */
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: #ffffff; /* White text */
+}
+
+.navbar-custom .nav-link:hover {
+    color: #ffdd57; /* Yellow on hover */
+}
+
+.navbar-custom .navbar-toggler {
+    border-color: #ffffff; /* White border for the toggle button */
+}
+
+.navbar-custom .navbar-toggler-icon {
+    color: #ffffff; /* White color for the icon */
+}
+
+.navbar-custom .nav-item {
+    margin-left: 15px; /* Spacing between nav items */
+}
+
+.navbar-custom .nav-link {
+    padding: 10px 15px; /* Padding for links */
+}
+
+/* Intro Section Styles */
+#intro {
+    font-family: 'Fredoka One', cursive;
+    text-align: center;
+    background: linear-gradient(135deg, rgba(106, 13, 173, 0.8), rgba(255, 204, 0, 0.8)); /* Gradient background */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+}
+
+/* Centered Container Styles */
+.centered-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh; /* Adjust as needed */
+    background-color: transparent; /* Optional background color for contrast */
+}
+
+/* Style for the semi-circle GIF */
+#yellowcat {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    width: 220px; /* Adjust the width as needed */
+    height: 150px; /* Adjust the height as needed */
+    border-radius: 50%; /* Creates the semi-circle effect */
+    overflow: hidden; /* Ensures content doesn't overflow the semi-circle shape */
+    position: relative;
+    top: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* hovering effects for the yellow cat*/
+#yellowcat:hover {
+    transform: scale(1.1) rotate(5deg); /* Slightly enlarges and rotates the image on hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4); /* Adds a deeper shadow on hover */
+    filter: brightness(1.2); /* Increases brightness on hover */
+}
+
+/* Styled Paragraph */
+.styled-paragraph p {
+    margin: 30px; /* Adds space outside the paragraph */
+    padding: 15px; /* Adds space inside the paragraph */
+}
+
+/* Pstyle Class */
+.pstyle {
+    font-family: 'Bangers', cursive;
+    text-align: center;
+    padding: 50px;
+    font-size: 37px;
+    font-weight: 700; /* Bold text */
+    color: white; /* White text color */
+    position: relative;
+    top: 37px;
+}
+
+/* Pstylee ID */
+#pstylee {
+    text-align: center;
+    font-weight: 300;
+}
+
+/* Nav Item Styles */
+.nav-item {
+    font-family: 'Fredoka One', cursive;
+}
+
+/* Homee ID */
+#homee {
+    font-family: 'Fredoka One', cursive;
+}
+
+/* Image Container Styles */
+#image-container {
+    display: flex;
+    justify-content: center; /* Centers the image horizontally */
+    align-items: center; /* Centers the image vertically */
+    height: 50vh;
+}
+
+
+/* Styles for the #zero ID */
+#zero {
+    width: 70vh; /* Adjust the width as needed */
+    height: 30vh; /* Maintain aspect ratio */
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Adds a shadow for depth */
+    transition: transform 0.3s; /* Smooth transition for hover effect */
+}
+
+#zero:hover {
+    transform: scale(1.1); /* Slightly enlarges the image on hover */
+}
+
+/* Styles for the #journey ID */
+#journey {
+    width: 70%; /* Adjust the width as needed */
+    margin: 0 auto; /* Center the element horizontally */
+    text-align: center; /* Center the text within the element */
+    position: relative;
+    bottom: 27px; /* Adjust the position */
+    font-weight: 700; /* Bold text */
+}
+
+/* Styles for the .img-fluid class */
+.img-fluid {
+    width: 100%;
+    height: 100%;
+    max-width: 700px; /* Sets a maximum width */
+    max-height: 300px; /* Sets a maximum height */
+    object-fit: cover; /* Ensures the image covers the container without stretching */
+    border-radius: 10px; /* Adds rounded corners */
+    object-align: center; /* Center the image */
+}
+
+.img-fluid:hover {
+    transform: scale(1.1) rotate(5deg); /* Enlarges and rotates the image on hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4); /* Adds a deeper shadow on hover */
+    filter: brightness(1.2); /* Increases brightness on hover */
+}
+
+/* Styles for the .col-md-4 class */
+.col-md-4 {
+    padding: 0px 50px 50px 50px; /* Padding around the element */
+}
+
+/* Styles for the #phototitle ID */
+#phototitle {
+    font-family: 'Fredoka One', cursive; /* Fun and unique font */
+    text-align: center;
+    background: linear-gradient(135deg, rgba(106, 13, 173, 0.8), rgba(255, 204, 0, 0.8)); /* Gradient background */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+}
+
+/* Styles for the #pstyleee ID */
+#pstyleee {
+    text-align: center;
+    font-size: 20px; /* Font size */
+}

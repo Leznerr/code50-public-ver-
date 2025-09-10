@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Buy Stocks
+{% endblock %}
+
+{% block main %}
+<div class="container">
+    <h1>Buy Stocks</h1>
+    <form action="{{ url_for('buy') }}" method="POST">
+        <div class="form-group">
+            <label for="symbol">Stock Symbol:</label>
+            <input type="text" name="symbol" id="symbol" class="form-control" required>
+        </div>
+        <div class="form-group">
+            <label for="shares">Number of Shares:</label>
+            <input type="number" name="shares" id="shares" class="form-control" required>
+        </div>
+        <button type="submit" class="btn btn-primary">Buy</button>
+    </form>
+</div>
+{% endblock %}

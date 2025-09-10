@@ -1,0 +1,21 @@
+HTML Tags:
+1. <body> - Defines the main content of the HTML document.
+2. <header> - Represents the introductory content or a set of navigational links.
+3. <footer> - Defines the footer for a document or section.
+4. <nav> - Represents a section of a page that links to other pages or parts within the page.
+5. <section> - Defines a section in a document.
+6. <img> - Embeds an image into the HTML document.
+7. <div> - Defines a division or a section in an HTML document.
+8. <p> - Defines a paragraph.
+9. <h1> - Defines the most important heading.
+10. <span> - Used to group inline-elements in a document.
+
+CSS Properties:
+1. background - Sets the background color or image for an element.
+2. color - Sets the color of the text.
+3. font-family - Specifies the font for an element.
+4. margin - Sets the margin area on all four sides of an element.
+5. padding - Sets the padding area on all four sides of an element.
+
+JavaScript and Bootstrap:
+I used JavaScript to add interactive elements to the website, such as hover effects and dynamic content updates. Bootstrap was utilized to ensure responsive design and consistent styling across different devices.
